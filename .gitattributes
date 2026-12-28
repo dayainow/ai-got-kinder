@@ -1,0 +1,4 @@
+# Preserve the verified product bytes on all runner operating systems.
+* text=auto eol=lf
+*.png binary
+*.zip binary

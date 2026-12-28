@@ -1,0 +1,13 @@
+# Maintaining Got Kinder
+
+This MIT-licensed release is a user-reviewed experimental preview, not a production guarantee. Keep hosted checks separate from local checks.
+
+1. Extract the complete tree. On Node 22+ run `node --test`, then `node tools/verify-ci.mjs`. No installation is required for either check. In a real checkout use `--checkout` to ignore only the real root .git directory. Use clean trees without build output.
+2. The fixed skill-first preview file list is in the verifier. SHA256SUMS lists every approved file except itself; it is not a signature. The fixed skill-first preview entry digest must match. For deliberate future changes, review the diff, rebuild, refresh both HTML copies byte-for-byte, update scope, reviewed digest, expected file list and checksums deliberately. Do not just bless an unreviewed tree.
+3. Optional: with Playwright and a compatible locally installed Chrome, set CHROMIUM_PATH then run `node tools/pages-smoke.mjs`. It serves exactly the staged page on loopback under /ai-got-kinder/, with fictional cases only. Its distinct-tab Ctrl+V is not an OS editor test.
+4. Release scope requires separate owner approval:
+   - This candidate is an experimental, user-reviewed skill preview with an optional local showcase. Explicit Claude web selection was tested, but the six-case semantic gate did not pass (see [release notes](RELEASE-NOTES.md)). Do not claim automatic meaning preservation or automatic activation. Any future automatic-preservation claim requires fresh independent evaluation of the exact host/model/workflow, including routine and hard Korean/English cases, without meaning changes or indeterminate cases.
+   - Windows native Notepad and macOS native TextEdit interoperability are not verified for this candidate. To claim native app paste support, test this exact artifact on Windows Chrome → Notepad and macOS Safari → TextEdit using fictional Korean and English text: review both texts, revise, compare again, approve, copy, inspect actual pasted text and confirm edits invalidate approval. Do not use personal clipboard history or real conversations. These are separate follow-up gates, not a claim of completion or owner permission to omit them.
+5. Publish the exact reviewed skill ZIP as a GitHub prerelease asset. Serve only `docs/` through GitHub Pages. Verify the deployed HTTPS page and downloaded ZIP against the accepted bytes, and check the actual hosted CI result. Visitors to GitHub Pages contact GitHub, which logs IP addresses. Keep raw user messages and sensitive reports out of public issues; do not promise a private reporting route before it is enabled.
+
+[Quick start](START.md) · [빠른 시작](START.ko.md) · [Report a bug](BUG-REPORT.md)
