@@ -62,10 +62,10 @@ function walk(rel=''){
   else{assert.ok(st.isFile()&&all.includes(key),'Unexpected file: '+key);seen.push(key);}
  }
 }
-walk();assert.deepEqual(seen.sort(),all,'File set differs from fixed skill-first preview.2 allowlist');
+walk();assert.deepEqual(seen.sort(),all,'File set differs from fixed website design candidate allowlist');
 const lines=expected.map(p=>digest(read(p))+'  '+p+'\n').join('');
 assert.ok(read(manifest).equals(Buffer.from(lines)), 'Manifest must cover the fixed allowlist exactly, once, sorted, with matching hashes');
-assert.equal(digest(read('OPEN.html')),'03a79158cbeb5e28a58a0b1873a2ce290ff0e11d22cf2f76326558d256382568','Not the accepted skill-first preview.2 app');
+assert.equal(digest(read('OPEN.html')),'83780745f5978b51873c17f6277650df9cc454b21314ee2cf1f90ed6d3bc27a1','Not the accepted website design candidate app');
 const embedded=/href="data:application\/zip;base64,([A-Za-z0-9+/=]+)"/.exec(read('OPEN.html').toString());
 assert.ok(embedded,'Missing embedded skill download');const blob=Buffer.from(embedded[1],'base64');
 assert.ok(blob.equals(read('skill/AI-Got-Kinder-skill-preview.2.zip')));assert.equal(digest(blob),'7607a3eaa6c30bad897aba64cbcef5f65bec4693399fdc488d6072c2cdc36cca');
@@ -83,4 +83,4 @@ for(let n=0;n<2;n++){
   execFileSync(process.execPath,[join(tmp,'tools','build.mjs')],{cwd:tmp});assert.ok(readFileSync(join(tmp,'OPEN.html')).equals(read('OPEN.html')),'Rebuild differs');
  }finally{rmSync(tmp,{recursive:true,force:true});}
 }
-console.log(expected.length+' checksums, fixed tree, relative links, exact skill-first preview.2/Pages and two independent clean builds passed.');
+console.log(expected.length+' checksums, fixed tree, relative links, exact website design candidate/Pages and two independent clean builds passed.');
