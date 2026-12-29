@@ -1,9 +1,9 @@
-# AI Got Kinder · website design candidate (unpublished)
+# AI Got Kinder · website refresh
 
 Base: public `v0.2.0-preview.2`; commit `cd394ba7561563cb0f7d2477cdc25301f80963af`. The skill ZIP is unchanged.
 
-## Private website candidate, visual review
-Baseline: the published tag v0.2.0-preview.2, commit cd394ba7561563cb0f7d2477cdc25301f80963af. The installable ZIP and skill files did not change. The candidate is not a published release.
+## Visual review before publication
+Baseline: the published tag v0.2.0-preview.2, commit cd394ba7561563cb0f7d2477cdc25301f80963af. The installable ZIP and skill files did not change. This refresh does not create a new skill release.
 - 1. Compared the baseline with the first new hero. Removed the FIELD EDITION/FIELD NOTES furniture and oversized slogan; moved the two message versions ahead of the setup notes. The first draft still had a generic title and a missing arrow glyph.
 - 2. Rendered the revised hero in Korean and English. Replaced the generic title with the selected conversation, used inline SVG for the arrow, and reflowed the draft into meaningful sentences. The 320px download label still wrapped.
 - 3. Inspected the work example at 320/390px. Kept the install action on a single line, removed the ornamental case number, and marked the phrase the reader should check. Shortened the Korean work title to avoid an orphaned final word.
@@ -20,4 +20,4 @@ Reference: iA Writer (https://ia.net/writer), for showing a piece of writing at 
 - Downloaded ZIP in every permutation matched the SHA-256 of the exact two-file release skill. Keyboard use tested for setup, choosing examples, and opening review.
 - Copy remained disabled until approval; approved draft pasted exactly into an independent tab. Edit and language change prevented stale approval; reload cleared texts. Landing generated no app network traffic; loopback contexts had no persistence. No script or WebSocket errors.
 - 26/26 unit tests and 40/40 existing browser review regressions passed. Those regressions cover literal pin mismatch, selected-span reconstruction, no overwrite of occupied fields, approval invalidation, clipboard-denial fallback, late callbacks and serialized actual clipboard writes. Both locales passed the existing Pages loopback smoke (not hosted HTTPS).
-- Screenshot media show authored fictional examples, not live AI. Scope is Linux Chromium desktop viewport emulation, not actual device/native paste or assistive technology. No new hosted or model tests were carried out. Previously verified host results are in [release notes](RELEASE-NOTES.md).
+- Screenshot media show authored fictional examples, not live AI. Scope is Linux Chromium desktop viewport emulation, not actual device/native paste or assistive technology. This local review did not include hosted or model tests. Previously verified host results are in [release notes](RELEASE-NOTES.md).

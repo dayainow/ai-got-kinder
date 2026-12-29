@@ -1,10 +1,10 @@
 # AI Got Kinder · A writing skill for the AI you use
 
-**Unpublished website design candidate** (`0.2.0-design-preview.3`). Open `OPEN.html` to see this version locally. The public links below still point to the previous released preview. The skill and its test evidence are unchanged.
+**Website refresh** (`0.2.0-design-preview.3`). Explore the showcase online or open `OPEN.html` locally. The installable skill remains `v0.2.0-preview.2`; its test evidence is unchanged.
 
 An installable Korean/English messaging skill for the AI you already use. The website is a showcase, not somewhere you have to visit every time you write. This experimental preview works with explicit selection in Claude web. Review the draft yourself before sending.
 
-[Previous public preview](https://dayainow.github.io/ai-got-kinder/) · [Get the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip) · [Setup](START.md) · [한국어](README.ko.md)
+[Explore examples](https://dayainow.github.io/ai-got-kinder/) · [Get the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip) · [Setup](START.md) · [한국어](README.ko.md)
 
 ![Preview of the installable skill and worked example](media/en-home.png)
 

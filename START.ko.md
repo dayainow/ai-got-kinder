@@ -1,6 +1,6 @@
 # AI Got Kinder · 내 채팅에서 말투만 다듬기
 
-이 비공개 웹 디자인 후보도 기존 `preview.2`와 동일한 설치 ZIP을 사용합니다. 로컬 `OPEN.html`에서 파일을 받을 수 있어요.
+새 웹사이트도 기존 `v0.2.0-preview.2`와 동일한 설치 ZIP을 사용합니다. 로컬 `OPEN.html`에서 파일을 받을 수 있어요.
 
 **사용자 검토형 실험판 preview.2** · 독립 앱 대신, 쓰고 있던 AI에 추가하는 작은 한·영 글쓰기 스킬입니다. 웹페이지는 예시를 보는 곳이지 매번 방문해야 하는 편집기가 아닙니다.
 
@@ -34,7 +34,7 @@ ZIP을 한 번 풀고 아래 경로 중 **쓰는 도구 하나만** 골라 `got-
 
 ### ChatGPT 웹
 
-[OpenAI의 스킬 지원 안내](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)에 따라 대상 워크스페이스에서 **Plugins → Skills → Add → Upload from your computer**가 보이는지 확인하세요. 개인 ChatGPT 채팅과 Codex CLI는 서로 다른 환경입니다. 이 후보 파일의 실제 ChatGPT 가져오기, 관리자 승인, 계정 간 동기화는 검증하지 않았습니다.
+[OpenAI의 스킬 지원 안내](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)에 따라 대상 워크스페이스에서 **Plugins → Skills → Add → Upload from your computer**가 보이는지 확인하세요. 개인 ChatGPT 채팅과 Codex CLI는 서로 다른 환경입니다. 이 스킬의 실제 ChatGPT 가져오기, 관리자 승인, 계정 간 동기화는 검증하지 않았습니다.
 
 ## 2. 첫 문장
 

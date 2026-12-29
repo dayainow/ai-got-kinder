@@ -1,6 +1,6 @@
-# Website design candidate · unpublished
+# Website refresh · design preview.3
 
-`0.2.0-design-preview.3` changes the presentation only. The original `preview.2` publication and the exact existing skill ZIP are unchanged. Website examples are authored workflow illustrations, not live AI chat or actual Claude screenshots. New local browser checks are documented in [design review](DESIGN-REVIEW.md). No fresh model invocation, native OS paste, or public deployment was carried out for this design candidate. The following evidence belongs to the unchanged earlier public skill.
+`0.2.0-design-preview.3` changes the presentation only. The original `preview.2` publication and the exact existing skill ZIP are unchanged. Website examples are authored workflow illustrations, not live AI chat or actual Claude screenshots. New local browser checks are documented in [design review](DESIGN-REVIEW.md). The local design verification did not include fresh model invocation, native OS paste or hosted HTTPS checks. Hosted deployment status is tracked separately by GitHub Pages and Actions. The following evidence belongs to the unchanged earlier public skill.
 
 # Got Kinder · explicit-call experimental preview
 

@@ -1,6 +1,6 @@
 # Add Got Kinder to your AI
 
-This private design candidate still uses the exact `preview.2` skill, not a new skill version. The download button in local `OPEN.html` saves that binary.
+The redesigned showcase uses the exact `v0.2.0-preview.2` skill, not a new skill version. The download button in local `OPEN.html` saves that binary.
 
 Download [the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip), not the surrounding website source. `got-kinder/SKILL.md` is at the first folder level; the other file is its examples. No scripts or additional packages. The skill does not send on your behalf. Your AI provider processes what you type. Review drafts before use; when unsure keep your original.
 

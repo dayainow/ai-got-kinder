@@ -1,10 +1,10 @@
 # AI Got Kinder · 평소 쓰는 AI에서 문장 다듬기
 
-**비공개 웹 디자인 후보** (`0.2.0-design-preview.3`). 이 버전은 `OPEN.html`을 열어 확인하세요. 아래 공개 링크는 기존 출시 버전이며, 설치용 스킬과 기존 모델 검증 결과는 변경하지 않았습니다.
+**웹사이트 디자인 업데이트** (`0.2.0-design-preview.3`). 공개 예시를 보거나 `OPEN.html`을 열어 로컬에서 확인하세요. 설치용 스킬은 기존 `v0.2.0-preview.2` 그대로이며 모델 검증 결과도 바뀌지 않았습니다.
 
 **갓카인더는 따로 방문하는 글쓰기 서비스가 아니라, 평소 쓰는 AI에 추가하는 한·영 메시지 스킬이에요.** Claude 웹에서 직접 불러 쓰는 실험판입니다. 사이트에서는 설치 파일과 작성 예시를 볼 수 있어요.
 
-[기존 공개 예시](https://dayainow.github.io/ai-got-kinder/) · [설치용 ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip) · [설치·업데이트·제거](START.ko.md) · [English](README.md)
+[예시 보기](https://dayainow.github.io/ai-got-kinder/) · [설치용 ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip) · [설치·업데이트·제거](START.ko.md) · [English](README.md)
 
 ![친구 초대에 답하는 예시와 실제 스킬 ZIP 다운로드](media/ko-home.png)
 
