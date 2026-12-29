@@ -1,3 +1,7 @@
+# Website refresh · design preview.3
+
+`0.2.0-design-preview.3` changes the presentation only. The original `preview.2` publication and the exact existing skill ZIP are unchanged. Website examples are authored workflow illustrations, not live AI chat or actual Claude screenshots. New local browser checks are documented in [design review](DESIGN-REVIEW.md). The local design verification did not include fresh model invocation, native OS paste or hosted HTTPS checks. Hosted deployment status is tracked separately by GitHub Pages and Actions. The following evidence belongs to the unchanged earlier public skill.
+
 # Got Kinder · explicit-call experimental preview
 
 **Use the skill in Claude web; review every draft before sending.** This is a preview of a writing aid, not a guarantee that a model preserves meaning. The underlying two-file skill ZIP is unchanged. The local website illustrates its purpose; examples on the website are authored, not live results. [한국어 설치 안내](START.ko.md) · [English setup](START.md).

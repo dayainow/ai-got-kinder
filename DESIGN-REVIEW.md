@@ -1,17 +1,23 @@
-# Field Notes · actual UI review passes
+# AI Got Kinder · website refresh
 
-The design remains local, type-led and bilingual. Desktop and mobile assets in media/ are actual synthetic Chrome captures. These are design reviews by the builder, not five independent human usability sessions.
+Base: public `v0.2.0-preview.2`; commit `cd394ba7561563cb0f7d2477cdc25301f80963af`. The skill ZIP is unchanged.
 
-1. **RC4 baseline / 1280:** verified the earlier page led with a clock/deadline and empty editing fields; replaced that hierarchy with host, use case and an examples gallery, and placed the editor behind an explicit button.
-2. **First skill-first spread / Korean 1280:** compared ink/serif heading with the worked example. Replaced generic setup CTA with a genuine self-contained ZIP download once available. Separated setup from download.
-3. **Narrow first fold / Korean 320×568:** before the compact pass the main result was clipped. Tightened type size, lines, group spacing and label rhythm; the complete central reply now fits before the fold. No horizontal scrolling.
-4. **English 390×844:** checked the original/after pair, labels and focus order with longer English strings. Revised the headline so it expresses an aim (clear boundaries), not an automatic meaning guarantee. Kept setup and comparison as separate actions.
-5. **Setup/contact surface / English 390:** expanded the actual guide and checked the first accurate consumer/CLI paths; kept the demo identifier on one line. The upload CTA saves a ZIP, not an account installation. The fallback is explicitly a prompt, not an integration.
-6. **Optional review / Korean 390:** opened the table request, inspected the source/draft, deletion/insertion legend and copy gate. Engaging the gallery never replaces an existing draft; opening comparison is explicit. Mobile diff retains visible change markers independent of color.
-7. **Final accuracy and interaction pass:** explicitly labelled the three scenes as written examples rather than a live model. Preview.2 carries the original period through the friend example instead of manufacturing enthusiasm. Repeated binary download, navigation, exact cross-tab clipboard paste, restoration of the gate after edits, locale retention and width checks on the final build.
+## Visual review before publication
+Baseline: the published tag v0.2.0-preview.2, commit cd394ba7561563cb0f7d2477cdc25301f80963af. The installable ZIP and skill files did not change. This refresh does not create a new skill release.
+- 1. Compared the baseline with the first new hero. Removed the FIELD EDITION/FIELD NOTES furniture and oversized slogan; moved the two message versions ahead of the setup notes. The first draft still had a generic title and a missing arrow glyph.
+- 2. Rendered the revised hero in Korean and English. Replaced the generic title with the selected conversation, used inline SVG for the arrow, and reflowed the draft into meaningful sentences. The 320px download label still wrapped.
+- 3. Inspected the work example at 320/390px. Kept the install action on a single line, removed the ornamental case number, and marked the phrase the reader should check. Shortened the Korean work title to avoid an orphaned final word.
+- 4. Read the comparison screen at desktop and mobile widths. Moved the real command and an explicit “written example, not live AI” label into the first viewport. Refined type, contrast and spacing in the review notice; made return/close secondary to user-approved copy.
+- 5. Opened installation with the keyboard and reviewed both language layouts. The combined CLI instructions were dense; separated Claude Code and Codex with their own readable project paths and a backup reminder.
+- 6. Revisited the complete landing, real-world trial note and all three examples after finishing. Confirmed 320px/mobile and desktop reflow with the final skin. The examples are authored; the separate Claude evidence is small and does not prove meaning preservation or automatic activation.
 
-Exact scope: 320/390/1280-pixel desktop Chromium emulations in KO/EN, each using file and local HTTP, not a real mobile device or hosted site. These UI checks do not establish assistive-technology coverage, native OS app paste or meaning preservation. Separate Claude web upload and model results are documented in [release notes](RELEASE-NOTES.md). No real personal text was used.
+Reference: iA Writer (https://ia.net/writer), for showing a piece of writing at reading size instead of a large marketing claim. No assets, typefaces, screenshots or passages were taken from iA Writer. No external fonts or scripts are requested by the showcase.
 
-**Keyboard follow-up:** installing-guide activation holds focus on the revealed section heading instead of BODY; the next Tab lands on the installation details summary. Rechecked both locale variants using the same existing visual design. The preview.2 skill ZIP is unchanged.
 
-**Explicit-call preview**: refreshed the setup text and locale screenshots. On this build, both locales passed the 320/390/1280-width file and localhost checks, including the exact skill download, install-guide focus and approval before copy. These are Linux Chromium checks, not native app results.
+## Final local browser verification
+
+- 12 permutations: Korean and English; 320×568, 390×844 and 1280×900; offline file and localhost HTTP. No horizontal overflow in landing, opened setup, selected examples or review.
+- Downloaded ZIP in every permutation matched the SHA-256 of the exact two-file release skill. Keyboard use tested for setup, choosing examples, and opening review.
+- Copy remained disabled until approval; approved draft pasted exactly into an independent tab. Edit and language change prevented stale approval; reload cleared texts. Landing generated no app network traffic; loopback contexts had no persistence. No script or WebSocket errors.
+- 26/26 unit tests and 40/40 existing browser review regressions passed. Those regressions cover literal pin mismatch, selected-span reconstruction, no overwrite of occupied fields, approval invalidation, clipboard-denial fallback, late callbacks and serialized actual clipboard writes. Both locales passed the existing Pages loopback smoke (not hosted HTTPS).
+- Screenshot media show authored fictional examples, not live AI. Scope is Linux Chromium desktop viewport emulation, not actual device/native paste or assistive technology. This local review did not include hosted or model tests. Previously verified host results are in [release notes](RELEASE-NOTES.md).

@@ -1,5 +1,7 @@
 # Add Got Kinder to your AI
 
+The redesigned showcase uses the exact `v0.2.0-preview.2` skill, not a new skill version. The download button in local `OPEN.html` saves that binary.
+
 Download [the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip), not the surrounding website source. `got-kinder/SKILL.md` is at the first folder level; the other file is its examples. No scripts or additional packages. The skill does not send on your behalf. Your AI provider processes what you type. Review drafts before use; when unsure keep your original.
 
 * **[Claude chat](https://support.claude.com/en/articles/12512180-use-skills-in-claude)**: if enabled for your account, **Plugins → Add → Upload plugin** and choose the intact skill ZIP. Under **My Uploads**, check that **Got kinder** is enabled. Start a fresh chat, type `/got-kinder`, select the menu entry, then paste your original message. You can also supply an original and an AI draft to review together. Check the wording yourself. Upload, selection, response and removal were tested on Claude web, not the desktop app. Workspace policy and account settings apply; do not rely on automatic activation.

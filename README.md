@@ -1,4 +1,6 @@
-# AI Got Kinder · Softer words. Clear boundaries.
+# AI Got Kinder · A writing skill for the AI you use
+
+**Website refresh** (`0.2.0-design-preview.3`). Explore the showcase online or open `OPEN.html` locally. The installable skill remains `v0.2.0-preview.2`; its test evidence is unchanged.
 
 An installable Korean/English messaging skill for the AI you already use. The website is a showcase, not somewhere you have to visit every time you write. This experimental preview works with explicit selection in Claude web. Review the draft yourself before sending.
 
@@ -11,7 +13,7 @@ An installable Korean/English messaging skill for the AI you already use. The we
 **Before**　Thanks for inviting me. I have plans that day. I can’t come.  
 **After**　Thanks for inviting me. I have plans that day, so I can’t make it.
 
-There’s no new promise to come next time. This is an authored illustration, not live model output or a guarantee. The website has three scenes (friends, work, resale), an actual offline skill ZIP download, and an optional local diff-and-copy editor. Simply open `OPEN.html` to explore without an account. No model runs on this page.
+There’s no new promise to come next time. This is an authored illustration, not live model output or a guarantee. The website has three scenes (friends, work, resale), the unchanged offline skill ZIP download, and an optional local diff-and-copy editor. Simply open `OPEN.html` to explore without an account. No model runs on this page.
 
 **Tested:** Claude web upload, explicit selection, six replies and removal. Both reviewers accepted four of the six drafts. One weakened a definite plan; another added “just” to a feeling. This small test is not an accuracy estimate. Automatic activation was not confirmed. Codex project discovery only was verified; Claude Code and ChatGPT installs were not. An installed skill uses the privacy policies of your selected host. Opening the local HTML does not contact a server. GitHub logs visitors’ IP addresses on the hosted Pages site. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
