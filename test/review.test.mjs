@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {inflateRawSync} from 'node:zlib';
 import {reviewPair,reviewGate,clipboardState,LIMIT} from '../src/review.mjs';
 import {pinCompleteSentences} from '../src/pins.mjs';
 import {captureSpan} from '../src/selection-edit.mjs';
@@ -38,4 +39,44 @@ test('duplicate finish cannot settle a newer clipboard write',()=>{
 });
 test('ordinary clipboard rejection does not imply previous clipboard change',()=>{
  const c=clipboardState();assert.equal(c.finish(c.begin(1),1,false),'fallback');assert.equal(c.notice(1),'');
+});
+
+const shipped=path=>readFileSync(new URL('../'+path,import.meta.url));
+const skillName='AI-Got-Kinder-skill-preview.3.zip';
+const skillZip=shipped('skill/'+skillName);
+test('reviewed archive contains exactly the two checked-in skill texts',()=>{
+  // Read only this pinned fixture's two deflated local records, never user ZIPs.
+  assert.equal(createHash('sha256').update(skillZip).digest('hex'),'14796fe0de6c9be7cf97ad188decdeef4ce8595643ea23b56b6d9f1b4ac0c2d5');
+  let offset=0;
+  for(const name of ['got-kinder/SKILL.md','got-kinder/references/examples.md']){
+    assert.equal(skillZip.readUInt32LE(offset),0x04034b50);
+    assert.equal(skillZip.readUInt16LE(offset+8),8);
+    const filenameEnd=offset+30+skillZip.readUInt16LE(offset+26);
+    assert.equal(skillZip.toString('utf8',offset+30,filenameEnd),name);
+    const start=filenameEnd+skillZip.readUInt16LE(offset+28);
+    const end=start+skillZip.readUInt32LE(offset+18);
+    const file=inflateRawSync(skillZip.subarray(start,end));
+    assert.ok(file.equals(shipped('skill/'+name)),'Stale install archive: '+name);
+    offset=end;
+  }
+  assert.equal(skillZip.readUInt32LE(offset),0x02014b50);
+  assert.equal(skillZip.readUInt32LE(skillZip.length-22),0x06054b50);
+  assert.equal(skillZip.readUInt16LE(skillZip.length-12),2);
+});
+
+test('offline and Pages entries offer the same single reviewed download and matching notes',()=>{
+  const {version}=JSON.parse(shipped('package.json'));
+  assert.equal(version,'0.2.0-preview.3');
+  for(const entry of ['OPEN.html','docs/index.html']){
+    const html=shipped(entry).toString('utf8');
+    const links=html.match(/<a\b[^>]*\bdownload=[^>]*>/g);
+    assert.equal(links?.length,1);
+    assert.ok(links[0].includes('id="getSkill"'));
+    assert.ok(links[0].includes('download="'+skillName+'"'));
+    assert.ok(links[0].includes('href="data:application/zip;base64,'+skillZip.toString('base64')+'"'));
+    assert.ok(html.includes('href="https://github.com/dayainow/ai-got-kinder/blob/v'+version+'/RELEASE-NOTES.md"'));
+    assert.ok(!html.includes('preview.2.zip'));
+    assert.ok(html.includes('preview.3은 Claude 웹에서 /got-kinder를 직접 선택해 한·영 예문 10건을 시험했어요. 앞서 내부에서 살펴본 36건 중 일부예요.'));
+    assert.ok(html.includes('We tried preview.3 in Claude web by selecting /got-kinder for 10 Korean and English examples from our 36 internal cases.'));
+  }
 });
