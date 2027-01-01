@@ -1,24 +1,20 @@
 # AI Got Kinder
 
-**“I might come” isn’t “I’ll be there.”** A Korean and English writing skill for softening a message or comparing an AI rewrite with what you actually said.
+**Did “maybe next week” just turn into a promise?**
 
-[Download the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.3/AI-Got-Kinder-skill-preview.3.zip) · [Try the examples](https://dayainow.github.io/ai-got-kinder/) · [Setup](START.md) · [한국어](README.ko.md)
+AI Got Kinder helps you soften a message in Korean or English and check whether an AI rewrite still says what you meant.
 
-## Catch a promise you never made
+**[Try 3 examples in your browser](https://dayainow.github.io/ai-got-kinder/)** · [Download the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.3/AI-Got-Kinder-skill-preview.3.zip) · [Setup](START.md) · [한국어](README.ko.md)
 
-> **Original**　I can’t come this week. I’m not sure about next week either.
->
-> **AI draft**　Sorry I can’t make it. I’ll definitely be there next week.
+| | Message |
+| --- | --- |
+| Original | I can’t come this week. **I’m not sure about next week.** |
+| AI draft | Sorry I can’t make it this week. **I’ll definitely be there next week.** |
+| My revision | I can’t make it this week. **I’m still unsure about next week.** |
 
-**Check**
+The draft added an apology and a promise. The revision keeps the refusal and leaves next week open.
 
-The AI draft adds an apology and turns uncertainty about next week into a promise.
-
-**Draft**
-
-I can’t make it this week. I’m not sure about next week either.
-
-This is a worked example, not a live model response. Results vary by host and model.
+This example is prewritten. The browser demo compares text locally, and the installed skill runs in your AI tool. Results vary by host and model.
 
 ## Use it where you write
 
@@ -37,3 +33,5 @@ The website shows three examples and an optional side-by-side editor. It does no
 **preview.3 is for human review.** Check dates, refusals, permissions and emotional intensity yourself before sending. See the [release notes](RELEASE-NOTES.md) for the exact scope of testing.
 
 [Prompt fallback](START.md) · [Read the skill](skill/got-kinder/SKILL.md) · [Report a fictional example](BUG-REPORT.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)
+
+If this helped, **star this repository** to find it again. · [Built by Daeui Hong](https://github.com/dayainow)
