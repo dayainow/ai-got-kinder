@@ -1,22 +1,39 @@
-# AI Got Kinder · A writing skill for the AI you use
+# AI Got Kinder
 
-**Website refresh** (`0.2.0-design-preview.3`). Explore the showcase online or open `OPEN.html` locally. The installable skill remains `v0.2.0-preview.2`; its test evidence is unchanged.
+**“I might come” isn’t “I’ll be there.”** A Korean and English writing skill for softening a message or comparing an AI rewrite with what you actually said.
 
-An installable Korean/English messaging skill for the AI you already use. The website is a showcase, not somewhere you have to visit every time you write. This experimental preview works with explicit selection in Claude web. Review the draft yourself before sending.
+[Download the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.3/AI-Got-Kinder-skill-preview.3.zip) · [Try the examples](https://dayainow.github.io/ai-got-kinder/) · [Setup](START.md) · [한국어](README.ko.md)
 
-[Explore examples](https://dayainow.github.io/ai-got-kinder/) · [Get the skill ZIP](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.2/AI-Got-Kinder-skill-preview.2.zip) · [Setup](START.md) · [한국어](README.ko.md)
+## Catch a promise you never made
 
-![Preview of the installable skill and worked example](media/en-home.png)
+> **Original**　I can’t come this week. I’m not sure about next week either.
+>
+> **AI draft**　Sorry I can’t make it. I’ll definitely be there next week.
 
-**Try it in Claude web:** type `/got-kinder` in a fresh chat, select **Got kinder** from the menu, then paste the message you want to soften. The skill proposes wording for you to check, not a message it sends for you.
+**Check**
 
-**Before**　Thanks for inviting me. I have plans that day. I can’t come.  
-**After**　Thanks for inviting me. I have plans that day, so I can’t make it.
+The AI draft adds an apology and turns uncertainty about next week into a promise.
 
-There’s no new promise to come next time. This is an authored illustration, not live model output or a guarantee. The website has three scenes (friends, work, resale), the unchanged offline skill ZIP download, and an optional local diff-and-copy editor. Simply open `OPEN.html` to explore without an account. No model runs on this page.
+**Draft**
 
-**Tested:** Claude web upload, explicit selection, six replies and removal. Both reviewers accepted four of the six drafts. One weakened a definite plan; another added “just” to a feeling. This small test is not an accuracy estimate. Automatic activation was not confirmed. Codex project discovery only was verified; Claude Code and ChatGPT installs were not. An installed skill uses the privacy policies of your selected host. Opening the local HTML does not contact a server. GitHub logs visitors’ IP addresses on the hosted Pages site. [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+I can’t make it this week. I’m not sure about next week either.
 
-[Validation and limits](RELEASE-NOTES.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+This is a worked example, not a live model response. Results vary by host and model.
 
-[Read the skill instructions](skill/got-kinder/SKILL.md) · [MIT license](LICENSE)
+## Use it where you write
+
+1. In [Claude web](https://claude.ai/plugins), choose **Add → Upload plugin** and upload the skill ZIP as downloaded.
+2. In a new chat, type `/got-kinder` and select **Got kinder** from the menu.
+3. Paste your message. To compare two versions, label them **Original:** and **AI draft:**.
+
+A regular rewrite leads with the draft. When the AI draft changes the meaning or you ask about a detail, the check comes first. Add **“Just the message”** to skip the commentary.
+
+![Worked example of declining an invitation and downloading the skill](media/en-home.png)
+
+## What runs where?
+
+The website shows three examples and an optional side-by-side editor. It does not run a model or send messages. Open `OPEN.html` locally to use it offline. The [hosted page](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) is served by GitHub, which logs visitor IP addresses. When you use the installed skill, your AI provider processes your input.
+
+**preview.3 is for human review.** Check dates, refusals, permissions and emotional intensity yourself before sending. See the [release notes](RELEASE-NOTES.md) for the exact scope of testing.
+
+[Prompt fallback](START.md) · [Read the skill](skill/got-kinder/SKILL.md) · [Report a fictional example](BUG-REPORT.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)

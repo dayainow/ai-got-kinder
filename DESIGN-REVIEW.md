@@ -1,4 +1,21 @@
-# AI Got Kinder · website refresh
+# Preview.3 · local checks
+
+The Korean and English pages retain the previous layout. Updated examples and setup copy accompany the new skill ZIP. The screenshots in media/ use fictional text.
+
+| Check | Result | Scope |
+|---|---|---|
+| Unit suite | 28 passed | Includes ZIP source matching and embedded file identity |
+| Review workflow | 40 passed | Keyboard and clipboard behavior, including delayed writes and denied access |
+| Layout and download | 12 passed | Korean and English × widths 320, 390 and 1280 × file and loopback HTTP |
+| Pages simulation | Both languages passed | Loopback path and offline download; no live GitHub deployment |
+
+The local browser runs used Linux headless Chromium. A paste into another browser tab is not native editor verification. No model was run by the page. See the [release notes](RELEASE-NOTES.md) for separate skill evaluation.
+
+---
+
+## Website refresh archive · December 2026
+
+The following notes refer to the earlier website-only update. For the current skill and its limits, see [release notes](RELEASE-NOTES.md).
 
 Base: public `v0.2.0-preview.2`; commit `cd394ba7561563cb0f7d2477cdc25301f80963af`. The skill ZIP is unchanged.
 

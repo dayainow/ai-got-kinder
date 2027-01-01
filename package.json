@@ -1,1 +1,1 @@
-{"name":"ai-got-kinder-skill-showcase","version":"0.2.0-design-preview.3","private":true,"type":"module","scripts":{"test":"node --test","build":"node tools/build.mjs"},"engines":{"node":">=22"},"license":"MIT"}
+{"name":"ai-got-kinder-skill-showcase","version":"0.2.0-preview.3","private":true,"type":"module","scripts":{"test":"node --test","build":"node tools/build.mjs"},"engines":{"node":">=22"},"license":"MIT"}

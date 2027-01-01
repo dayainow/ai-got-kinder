@@ -34,7 +34,7 @@ const expected=[
  "media/ko-mobile.png",
  "media/ko-showcase.png",
  "package.json",
- "skill/AI-Got-Kinder-skill-preview.2.zip",
+ "skill/AI-Got-Kinder-skill-preview.3.zip",
  "skill/got-kinder/SKILL.md",
  "skill/got-kinder/references/examples.md",
  "src/app.js",
@@ -62,13 +62,13 @@ function walk(rel=''){
   else{assert.ok(st.isFile()&&all.includes(key),'Unexpected file: '+key);seen.push(key);}
  }
 }
-walk();assert.deepEqual(seen.sort(),all,'File set differs from fixed website design candidate allowlist');
+walk();assert.deepEqual(seen.sort(),all,'File set differs from fixed preview.3 release candidate allowlist');
 const lines=expected.map(p=>digest(read(p))+'  '+p+'\n').join('');
 assert.ok(read(manifest).equals(Buffer.from(lines)), 'Manifest must cover the fixed allowlist exactly, once, sorted, with matching hashes');
-assert.equal(digest(read('OPEN.html')),'83780745f5978b51873c17f6277650df9cc454b21314ee2cf1f90ed6d3bc27a1','Not the accepted website design candidate app');
+assert.equal(digest(read('OPEN.html')),'24bc8303e6dfa96ac31a9df02196eff8d2aee9c8199566bca5ea6e403556600e','Not the accepted preview.3 release candidate app');
 const embedded=/href="data:application\/zip;base64,([A-Za-z0-9+/=]+)"/.exec(read('OPEN.html').toString());
 assert.ok(embedded,'Missing embedded skill download');const blob=Buffer.from(embedded[1],'base64');
-assert.ok(blob.equals(read('skill/AI-Got-Kinder-skill-preview.2.zip')));assert.equal(digest(blob),'7607a3eaa6c30bad897aba64cbcef5f65bec4693399fdc488d6072c2cdc36cca');
+assert.ok(blob.equals(read('skill/AI-Got-Kinder-skill-preview.3.zip')));assert.equal(digest(blob),'14796fe0de6c9be7cf97ad188decdeef4ce8595643ea23b56b6d9f1b4ac0c2d5');
 assert.equal(read('docs/.nojekyll').length,0);assert.ok(read('docs/index.html').equals(read('OPEN.html')),'Pages mirror differs from reviewed app');
 for(const p of expected.filter(n=>n.endsWith('.md'))){
  const md=read(p).toString('utf8');for(const m of md.matchAll(/\[[^\]]*\]\(([^)\s]+)\)/g)){
@@ -77,10 +77,14 @@ for(const p of expected.filter(n=>n.endsWith('.md'))){
  }
 }
 for(let n=0;n<2;n++){
- const tmp=mkdtempSync(join(tmpdir(),'kinder-rc4-build-'));try{
-  cpSync(at('src'),join(tmp,'src'),{recursive:true});mkdirSync(join(tmp,'tools'));
+ const tmp=mkdtempSync(join(tmpdir(),'kinder-preview-3-build-'));try{
+  for(const dir of ['src','skill'])cpSync(at(dir),join(tmp,dir),{recursive:true});
+  cpSync(at('package.json'),join(tmp,'package.json'));mkdirSync(join(tmp,'tools'));
   cpSync(at('tools/build.mjs'),join(tmp,'tools','build.mjs'));
-  execFileSync(process.execPath,[join(tmp,'tools','build.mjs')],{cwd:tmp});assert.ok(readFileSync(join(tmp,'OPEN.html')).equals(read('OPEN.html')),'Rebuild differs');
+  execFileSync(process.execPath,[join(tmp,'tools','build.mjs')],{cwd:tmp});
+  for(const entry of ['OPEN.html','docs/index.html']){
+   assert.ok(readFileSync(join(tmp,entry)).equals(read(entry)),'Rebuild differs: '+entry);
+  }
  }finally{rmSync(tmp,{recursive:true,force:true});}
 }
-console.log(expected.length+' checksums, fixed tree, relative links, exact website design candidate/Pages and two independent clean builds passed.');
+console.log(expected.length+' checksums, fixed tree, relative links, exact preview.3 release candidate/Pages and two independent clean builds passed.');
