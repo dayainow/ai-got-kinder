@@ -1,24 +1,20 @@
 # AI Got Kinder · 갓카인더
 
-**“갈 수 있어”를 “갈게”로 바꾸지 않도록.** 한국어와 영어로 쓴 메시지의 말투를 다듬고, AI 초안이 원래 뜻과 달라진 부분을 짚어 주는 스킬입니다.
+**“다음 주는 아직 모르겠어”가 어느새 약속이 됐나요?**
 
-[설치용 ZIP 받기](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.3/AI-Got-Kinder-skill-preview.3.zip) · [예시 보기](https://dayainow.github.io/ai-got-kinder/) · [설치·업데이트·제거](START.ko.md) · [English](README.md)
+갓카인더는 한국어와 영어 메시지의 말투를 다듬고, AI가 고친 문장을 원문과 비교해 뜻이 달라진 부분을 짚어 주는 스킬입니다.
 
-## 거절했는데, 약속이 생겼다면
+**[설치 없이 예시 3개 보기](https://dayainow.github.io/ai-got-kinder/)** · [설치용 ZIP 받기](https://github.com/dayainow/ai-got-kinder/releases/download/v0.2.0-preview.3/AI-Got-Kinder-skill-preview.3.zip) · [설치·업데이트·제거](START.ko.md) · [English](README.md)
 
-> **원문**　이번 주는 못 가. 다음 주에도 갈지는 모르겠어.
->
-> **AI 초안**　이번엔 아쉽지만 다음 주에 꼭 갈게.
+| | 메시지 |
+| --- | --- |
+| 원문 | 이번 주는 못 가. **다음 주는 아직 모르겠어.** |
+| AI 초안 | 이번 주는 못 가서 미안해. **다음 주엔 꼭 갈게.** |
+| 직접 고친 문장 | 이번 주는 가기 어려워. **다음 주는 아직 잘 모르겠어.** |
 
-**확인할 점**
+AI 초안에 원래 없던 사과와 약속이 생겼어요. 마지막 문장은 이번 주 초대는 거절하면서 다음 주 일정은 열어 둡니다.
 
-‘다음 주에도 갈지는 모르겠어’가 ‘다음 주에 꼭 갈게’라는 약속으로 바뀌었어요. 원문에 없던 아쉬움도 덧붙었어요.
-
-**보낼 문장**
-
-이번 주는 못 가. 다음 주에도 갈 수 있을지는 아직 모르겠어.
-
-위 대화는 사용법을 보여 주려고 만든 예시입니다. 실제 답변은 모델마다 다를 수 있어요.
+직접 작성한 예시입니다. 웹에서는 브라우저 안에서 두 문장을 비교하고, 설치한 스킬은 사용하는 AI 도구에서 실행됩니다. 결과는 모델마다 달라질 수 있어요.
 
 ## 평소 쓰는 채팅에서 시작하세요
 
@@ -37,3 +33,5 @@
 **preview.3은 직접 검토하는 실험판입니다.** 말투를 다듬어도 날짜, 거절, 허락, 감정의 강도는 원문과 대조하세요. 이번 버전의 검증 범위는 [출시 노트](RELEASE-NOTES.md)에서 확인할 수 있어요.
 
 [설치 없이 쓸 지시문](START.ko.md) · [스킬 원문](skill/got-kinder/SKILL.md) · [가상 예문으로 오류 제보](BUG-REPORT.md) · [기여](CONTRIBUTING.md) · [보안](SECURITY.md) · [MIT](LICENSE)
+
+다시 쓰고 싶다면 이 저장소에 **Star**를 눌러 두세요. · [만든 사람 홍대의](https://github.com/dayainow)
