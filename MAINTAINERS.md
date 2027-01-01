@@ -1,13 +1,15 @@
-# Maintaining Got Kinder
+# Maintaining AI Got Kinder
 
-This MIT-licensed website refresh accompanies a user-reviewed experimental skill preview, not a production guarantee. Keep hosted checks separate from local checks.
+## Review locally
 
-1. Extract the complete tree. On Node 22+ run `node --test`, then `node tools/verify-ci.mjs`. No installation is required for either check. In a real checkout use `--checkout` to ignore only the real root .git directory. Use clean trees without build output.
-2. The fixed reviewed-website file list is in the verifier. SHA256SUMS lists every approved file except itself; it is not a signature. The fixed reviewed-website entry digest must match. For deliberate future changes, review the diff, rebuild, refresh both HTML copies byte-for-byte, update scope, reviewed digest, expected file list and checksums deliberately. Do not just bless an unreviewed tree.
-3. Optional: with Playwright and a compatible locally installed Chrome, set CHROMIUM_PATH then run `node tools/pages-smoke.mjs`. It serves exactly the staged page on loopback under /ai-got-kinder/, with fictional cases only. Its distinct-tab Ctrl+V is not an OS editor test.
-4. Release scope requires separate owner approval:
-   - The existing skill is an experimental, user-reviewed skill preview with an optional local showcase. Explicit Claude web selection was tested, but the six-case semantic gate did not pass (see [release notes](RELEASE-NOTES.md)). Do not claim automatic meaning preservation or automatic activation. Any future automatic-preservation claim requires fresh independent evaluation of the exact host/model/workflow, including routine and hard Korean/English cases, without meaning changes or indeterminate cases.
-   - Windows native Notepad and macOS native TextEdit interoperability are not verified for this website refresh. To claim native app paste support, test this exact artifact on Windows Chrome → Notepad and macOS Safari → TextEdit using fictional Korean and English text: review both texts, revise, compare again, approve, copy, inspect actual pasted text and confirm edits invalidate approval. Do not use personal clipboard history or real conversations. These are separate follow-up gates, not a claim of completion or owner permission to omit them.
-5. The existing reviewed skill ZIP is already available as the v0.2.0-preview.2 GitHub prerelease asset. Do not change its tag or bytes for a website-only update. Serve only `docs/` through GitHub Pages. Verify the deployed HTTPS page and downloaded ZIP against the accepted bytes, and check the actual hosted CI result. Visitors to GitHub Pages contact GitHub, which logs IP addresses. Keep raw user messages and sensitive reports out of public issues; do not promise a private reporting route before it is enabled.
+1. In a clean checkout on Node 22+, run `node --test` and `node tools/verify-ci.mjs --checkout`. An extracted source archive without a Git directory uses `node tools/verify-ci.mjs`. No dependency installation is needed for these checks.
+2. On intentional changes, compare the ZIP contents with both source files under `skill/got-kinder/`. An install ZIP contains only the folder’s SKILL.md and references/examples.md. Never package accounts, chats, clipboard contents, test logs or the repository itself as a skill.
+3. Build with `node tools/build.mjs`. Confirm that OPEN.html and docs/index.html match byte for byte. Review the changes before replacing pinned hashes or regenerating SHA256SUMS. The manifest covers the fixed file list except itself; it is not a signature.
+4. With Playwright and a local Chromium executable available, set CHROMIUM_PATH and run `node tools/pages-smoke.mjs` and `node tools/review-smoke.mjs OPEN.html ../review-checks`. Keep output outside the source tree. Check both languages, keyboard navigation, download bytes, long text and copy invalidation. Browser-to-browser paste does not prove native editor support.
+5. With permission, exercise the exact ZIP on the intended host. Use fictional prompts in new chats. Test refusals, amounts, dates, permissions and conflicting AI drafts. Record separately whether the skill was selected, whether the rewrite is faithful and whether the check is useful. Do not overwrite existing installations.
 
-[Quick start](START.md) · [빠른 시작](START.ko.md) · [Report a bug](BUG-REPORT.md)
+## Publish only with the owner’s approval
+
+- Keep existing tags and assets. Tag a reviewed revision and attach the exact ZIP as a **prerelease** asset. Check the filename, download URL, byte size and digest before directing people to it.
+- Verify hosted checks and the GitHub Pages deployment separately. Serve only docs/. Confirm the hosted HTML and its downloaded ZIP match the reviewed builds. If they differ, stop promotion and investigate. Roll back using a reviewed revert and the previous release, never by reusing a tag for different bytes.
+- Keep limitations in [release notes](RELEASE-NOTES.md). Never imply models always preserve meaning, trigger automatically or send on the writer’s behalf. Use only fictional examples in public [bug reports](BUG-REPORT.md).
